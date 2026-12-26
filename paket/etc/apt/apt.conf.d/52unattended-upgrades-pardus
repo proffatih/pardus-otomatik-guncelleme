@@ -1,0 +1,18 @@
+// Pardus otomatik guncelleme
+Unattended-Upgrade::Origins-Pattern {
+        "origin=Pardus";
+        "origin=Google LLC";
+        "origin=code stable";
+        "origin=Anthropic";
+};
+// NVIDIA surucusu elle guncellenir (oturum acikken ekran bozulmasin)
+Unattended-Upgrade::Package-Blacklist {
+        "nvidia-";
+        "libnvidia-";
+        "firmware-nvidia-";
+        "xserver-xorg-video-nvidia";
+};
+Unattended-Upgrade::Remove-Unused-Kernel-Packages "true";
+Unattended-Upgrade::Remove-Unused-Dependencies "true";
+Unattended-Upgrade::Automatic-Reboot "false";
+Unattended-Upgrade::OnlyOnACPower "true";

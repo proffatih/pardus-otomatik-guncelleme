@@ -1,0 +1,12 @@
+Package: pardus-otomatik-guncelleme
+Version: 1.0.0
+Section: admin
+Priority: optional
+Architecture: all
+Depends: unattended-upgrades, powermgmt-base
+Maintainer: Fatih Gul <proffatih@users.noreply.github.com>
+Description: Pardus icin sifresiz gunluk otomatik guncelleme
+ Pardus, Google Chrome, VS Code ve Claude depolarindan gelen guncellemeleri
+ her gun arka planda kurar. NVIDIA surucusu haric tutulur, otomatik yeniden
+ baslatma yapilmaz, pildeyken guncelleme atlanir.
+ Kaldirmak otomatik guncellemeyi kapatir.

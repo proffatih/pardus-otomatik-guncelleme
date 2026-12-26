@@ -1,0 +1,5 @@
+// pardus-otomatik-guncelleme paketi (20auto-upgrades ayarlarini ezer)
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Download-Upgradeable-Packages "1";
+APT::Periodic::Unattended-Upgrade "1";
+APT::Periodic::AutocleanInterval "7";

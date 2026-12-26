@@ -1,0 +1,15 @@
+name: paket
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh derle.sh
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: pardus-otomatik-guncelleme_*_all.deb
